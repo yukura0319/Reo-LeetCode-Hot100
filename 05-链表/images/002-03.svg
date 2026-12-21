@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="762" viewBox="0 0 1080 762" role="img" aria-labelledby="title desc">
+<title id="title">两数相加 · 从个位开始逐位相加</title>
+<desc id="desc">链表 2、4、3 表示 342，链表 5、6、4 表示 465。个位 2 加 5 得 7，十位 4 加 6 得 10，写 0 进 1，百位 3 加 4 再加 1 得 8。结果链表 7、0、8 表示 807。</desc>
+<style>
+text{font:22px Arial,"Microsoft YaHei","Noto Sans CJK SC",sans-serif;fill:#152d4d;text-anchor:middle}
+.title{font-size:32px;font-weight:bold}
+.bold{font-weight:bold}
+.node{font-size:30px;font-weight:bold}
+.math{font-size:25px;font-weight:bold}
+.code{font: bold 21px Consolas,monospace}
+.muted{fill:#526883}
+.orange{fill:#b64909;font-weight:bold}
+.green{fill:#08735b;font-weight:bold}
+</style>
+<defs>
+<marker id="link" markerWidth="5" markerHeight="5" refX="5" refY="2.5" orient="auto"><path d="M0 0L5 2.5L0 5Z" fill="#536b8c"/></marker>
+<marker id="carry" markerWidth="4" markerHeight="4" refX="4" refY="2" orient="auto"><path d="M0 0L4 2L0 4Z" fill="#d56013"/></marker>
+</defs>
+<rect width="1080" height="762" fill="white"/>
+<text x="202" y="52" class="title">两数相加 · 从个位开始</text>
+<text x="859" y="52" class="title green">342 + 465 = 807</text>
+<rect x="24" y="86" width="1032" height="577" rx="20" fill="#f3f7fc"/>
+<path d="M24 150H1056M24 331H1056M24 463H1056M24 552H1056" stroke="#d5e0ed" stroke-width="2"/>
+<path d="M217 104V646" stroke="#d5e0ed" stroke-width="2"/>
+<text x="120" y="126" class="bold">计算顺序</text>
+<text x="120" y="206" class="math">l1</text>
+<text x="120" y="291" class="math">l2</text>
+<text x="120" y="380" class="muted">上轮进位</text>
+<text x="120" y="439" class="bold">当前总和</text>
+<text x="120" y="516" class="muted">下轮进位</text>
+<text x="120" y="616" class="green">结果链表</text>
+<g transform="translate(357 0)">
+<text y="126" class="bold">第 1 轮 · 个位</text>
+<circle cy="198" r="31" fill="#e1edff" stroke="#275fb9" stroke-width="3"/><text y="208" class="node">2</text>
+<path d="M39 198h202" stroke="#536b8c" stroke-width="3" marker-end="url(#link)"/>
+<circle cy="283" r="31" fill="#e1edff" stroke="#275fb9" stroke-width="3"/><text y="293" class="node">5</text>
+<path d="M39 283h202" stroke="#536b8c" stroke-width="3" marker-end="url(#link)"/>
+<circle cy="608" r="31" fill="#cff4e8" stroke="#10836b" stroke-width="3"/><text y="618" class="node">7</text>
+<path d="M39 608h202" stroke="#536b8c" stroke-width="3" marker-end="url(#link)"/>
+<rect x="-36" y="351" width="72" height="42" rx="21" fill="#e3ebf5"/><text y="380" class="muted">0</text>
+<rect x="-36" y="487" width="72" height="42" rx="21" fill="#e3ebf5"/><text y="516" class="muted">0</text>
+<text y="440" class="math">2 + 5 + <tspan>0</tspan> = 7</text>
+</g>
+<g transform="translate(637 0)">
+<text y="126" class="bold">第 2 轮 · 十位</text>
+<circle cy="198" r="31" fill="#e1edff" stroke="#275fb9" stroke-width="3"/><text y="208" class="node">4</text>
+<path d="M39 198h202" stroke="#536b8c" stroke-width="3" marker-end="url(#link)"/>
+<circle cy="283" r="31" fill="#e1edff" stroke="#275fb9" stroke-width="3"/><text y="293" class="node">6</text>
+<path d="M39 283h202" stroke="#536b8c" stroke-width="3" marker-end="url(#link)"/>
+<circle cy="608" r="31" fill="#cff4e8" stroke="#10836b" stroke-width="3"/><text y="618" class="node">0</text>
+<path d="M39 608h202" stroke="#536b8c" stroke-width="3" marker-end="url(#link)"/>
+<rect x="-36" y="351" width="72" height="42" rx="21" fill="#e3ebf5"/><text y="380" class="muted">0</text>
+<rect x="-36" y="487" width="72" height="42" rx="21" fill="#ffdfb9"/><text y="516" class="orange">1</text>
+<text y="440" class="math">4 + 6 + <tspan>0</tspan> = 10</text>
+</g>
+<g transform="translate(917 0)">
+<text y="126" class="bold">第 3 轮 · 百位</text>
+<circle cy="198" r="31" fill="#e1edff" stroke="#275fb9" stroke-width="3"/><text y="208" class="node">3</text>
+<circle cy="283" r="31" fill="#e1edff" stroke="#275fb9" stroke-width="3"/><text y="293" class="node">4</text>
+<circle cy="608" r="31" fill="#cff4e8" stroke="#10836b" stroke-width="3"/><text y="618" class="node">8</text>
+<rect x="-36" y="351" width="72" height="42" rx="21" fill="#ffdfb9"/><text y="380" class="orange">1</text>
+<rect x="-36" y="487" width="72" height="42" rx="21" fill="#e3ebf5"/><text y="516" class="muted">0</text>
+<text y="440" class="math">3 + 4 + <tspan class="orange">1</tspan> = 8</text>
+</g>
+<path d="M678 508H757Q777 508 777 488V392Q777 372 797 372H875" fill="none" stroke="#d56013" stroke-width="4" marker-end="url(#carry)"/>
+<text x="836" y="498" class="orange">进 1</text>
+<rect x="24" y="686" width="497" height="58" rx="13" fill="#e6f7f1"/>
+<rect x="539" y="686" width="517" height="58" rx="13" fill="#fff1df"/>
+<text x="272" y="723" class="green">存入节点<tspan dx="24" class="code">num = total % 10</tspan></text>
+<text x="798" y="723" class="orange">下轮进位<tspan dx="24" class="code">carry = total // 10</tspan></text>
+</svg>
