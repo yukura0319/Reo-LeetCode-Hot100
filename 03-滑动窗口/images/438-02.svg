@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1470" height="1060" viewBox="0 0 1470 1060" role="img" aria-labelledby="title desc">
+<title id="title">在 cbaebabacd 中查找 abc 的所有字母异位词</title>
+<desc id="desc">蓝框从左指针 i 到右指针 j，长度为 3。右侧按 a、b、c、d、e 的顺序统计次数，其余字母均为零。起点 0 的 cba 和起点 6 的 bac 匹配。</desc>
+<style>
+text {font: 30px Arial, "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; text-anchor:middle; fill:#07132d}
+.label,.hit,.num {font-weight:bold}
+.char {font-size:48px;font-weight:bold}
+.ptr {font-size:34px;font-weight:bold;font-style:italic}
+.note {font-size:26px;fill:#405576}
+.hit {fill:#0645ad}
+</style>
+<rect width="1470" height="1060" fill="white"/>
+<text x="125" y="70" class="label">p = "abc"</text>
+<rect x="260" y="39" width="60" height="38" rx="8" fill="#d6e9ff" stroke="#0645ad" stroke-width="4"/>
+<text x="398" y="68" class="note">当前窗口</text><text x="502" y="69" class="ptr">i</text><text x="579" y="68" class="note">左指针</text><text x="673" y="69" class="ptr">j</text><text x="750" y="68" class="note">右指针</text>
+<text x="977" y="87" class="label">目标次数</text>
+<text x="1140" y="38" class="hit">a</text><text x="1204" y="38" class="hit">b</text><text x="1268" y="38" class="hit">c</text><text x="1332" y="38" class="hit">d</text><text x="1396" y="38" class="hit">e</text><text x="1140" y="87" class="num">1</text><text x="1204" y="87" class="num">1</text><text x="1268" y="87" class="num">1</text><text x="1332" y="87" class="num">0</text><text x="1396" y="87" class="num">0</text>
+<path d="M30 112H1436" stroke="#ccd9ee" stroke-width="2"/>
+<g transform="translate(0 150)">
+  <rect x="30" y="6" width="190" height="66" rx="22" fill="#d4dff3"/>
+  <text x="125" y="51" class="label">初始窗口</text>
+  <rect x="250" width="800" height="78" rx="14" fill="white" stroke="#08152d" stroke-width="3"/>
+  <path d="M330 0v78M410 0v78M490 0v78M570 0v78M650 0v78M730 0v78M810 0v78M890 0v78M970 0v78" stroke="#08152d" stroke-width="2"/>
+  <rect x="250" y="-1" width="240" height="80" rx="14" stroke="#0645ad" stroke-width="6" fill="#d6e9ff"/>
+  <path d="M330 2v74m80 -74v74" stroke="#4877bf" stroke-width="2"/>
+  <text x="290" y="54" class="char">c</text><text x="370" y="54" class="char">b</text><text x="450" y="54" class="char">a</text><text x="530" y="54" class="char">e</text><text x="610" y="54" class="char">b</text><text x="690" y="54" class="char">a</text><text x="770" y="54" class="char">b</text><text x="850" y="54" class="char">a</text><text x="930" y="54" class="char">c</text><text x="1010" y="54" class="char">d</text>
+  <g transform="translate(290 91)"><path d="M-10 11L0 0L10 11M0 0V26" fill="none" stroke="#08152d" stroke-width="4" stroke-linecap="round"/><text x="0" y="59" class="ptr">i</text></g><g transform="translate(450 91)"><path d="M-10 11L0 0L10 11M0 0V26" fill="none" stroke="#08152d" stroke-width="4" stroke-linecap="round"/><text x="0" y="59" class="ptr">j</text></g>
+  <rect x="1100" y="-10" width="336" height="120" rx="21" fill="white" stroke="#81a2df" stroke-width="2.5" stroke-dasharray="10 7"/>
+  <text x="1140" y="34" class="num">1</text><text x="1204" y="34" class="num">1</text><text x="1268" y="34" class="num">1</text><text x="1332" y="34" class="num">0</text><text x="1396" y="34" class="num">0</text>
+  <text x="1268" y="85" class="hit">匹配，记录 0</text>
+  <path d="M634 163h32v22h15l-31 27-31-27h15z" fill="#a4bfec"/><text x="867" y="193" class="note">移出 c，移入 e</text>
+</g>
+<g transform="translate(0 367)">
+  <rect x="30" y="6" width="190" height="66" rx="22" fill="#d4dff3"/>
+  <text x="125" y="51" class="label">右移一位</text>
+  <rect x="250" width="800" height="78" rx="14" fill="white" stroke="#08152d" stroke-width="3"/>
+  <path d="M330 0v78M410 0v78M490 0v78M570 0v78M650 0v78M730 0v78M810 0v78M890 0v78M970 0v78" stroke="#08152d" stroke-width="2"/>
+  <rect x="330" y="-1" width="240" height="80" rx="14" stroke="#0645ad" stroke-width="6" fill="#d6e9ff"/>
+  <path d="M410 2v74m80 -74v74" stroke="#4877bf" stroke-width="2"/>
+  <text x="290" y="54" class="char">c</text><text x="370" y="54" class="char">b</text><text x="450" y="54" class="char">a</text><text x="530" y="54" class="char">e</text><text x="610" y="54" class="char">b</text><text x="690" y="54" class="char">a</text><text x="770" y="54" class="char">b</text><text x="850" y="54" class="char">a</text><text x="930" y="54" class="char">c</text><text x="1010" y="54" class="char">d</text>
+  <g transform="translate(370 91)"><path d="M-10 11L0 0L10 11M0 0V26" fill="none" stroke="#08152d" stroke-width="4" stroke-linecap="round"/><text x="0" y="59" class="ptr">i</text></g><g transform="translate(530 91)"><path d="M-10 11L0 0L10 11M0 0V26" fill="none" stroke="#08152d" stroke-width="4" stroke-linecap="round"/><text x="0" y="59" class="ptr">j</text></g>
+  <rect x="1100" y="-10" width="336" height="120" rx="21" fill="white" stroke="#81a2df" stroke-width="2.5" stroke-dasharray="10 7"/>
+  <text x="1140" y="34" class="num">1</text><text x="1204" y="34" class="num">1</text><text x="1268" y="34" class="num">0</text><text x="1332" y="34" class="num">0</text><text x="1396" y="34" class="num">1</text>
+  <text x="1268" y="85" class="note">不匹配</text>
+  <path d="M634 163h32v22h15l-31 27-31-27h15z" fill="#a4bfec"/><text x="867" y="193" class="note">依次检查起点 2 到 5</text>
+</g>
+<g transform="translate(0 584)">
+  <rect x="30" y="6" width="190" height="66" rx="22" fill="#d4dff3"/>
+  <text x="125" y="51" class="label">再次匹配</text>
+  <rect x="250" width="800" height="78" rx="14" fill="white" stroke="#08152d" stroke-width="3"/>
+  <path d="M330 0v78M410 0v78M490 0v78M570 0v78M650 0v78M730 0v78M810 0v78M890 0v78M970 0v78" stroke="#08152d" stroke-width="2"/>
+  <rect x="730" y="-1" width="240" height="80" rx="14" stroke="#0645ad" stroke-width="6" fill="#d6e9ff"/>
+  <path d="M810 2v74m80 -74v74" stroke="#4877bf" stroke-width="2"/>
+  <text x="290" y="54" class="char">c</text><text x="370" y="54" class="char">b</text><text x="450" y="54" class="char">a</text><text x="530" y="54" class="char">e</text><text x="610" y="54" class="char">b</text><text x="690" y="54" class="char">a</text><text x="770" y="54" class="char">b</text><text x="850" y="54" class="char">a</text><text x="930" y="54" class="char">c</text><text x="1010" y="54" class="char">d</text>
+  <g transform="translate(770 91)"><path d="M-10 11L0 0L10 11M0 0V26" fill="none" stroke="#08152d" stroke-width="4" stroke-linecap="round"/><text x="0" y="59" class="ptr">i</text></g><g transform="translate(930 91)"><path d="M-10 11L0 0L10 11M0 0V26" fill="none" stroke="#08152d" stroke-width="4" stroke-linecap="round"/><text x="0" y="59" class="ptr">j</text></g>
+  <rect x="1100" y="-10" width="336" height="120" rx="21" fill="white" stroke="#81a2df" stroke-width="2.5" stroke-dasharray="10 7"/>
+  <text x="1140" y="34" class="num">1</text><text x="1204" y="34" class="num">1</text><text x="1268" y="34" class="num">1</text><text x="1332" y="34" class="num">0</text><text x="1396" y="34" class="num">0</text>
+  <text x="1268" y="85" class="hit">匹配，记录 6</text>
+  <path d="M634 163h32v22h15l-31 27-31-27h15z" fill="#a4bfec"/><text x="867" y="193" class="note">移出 b，移入 d</text>
+</g>
+<g transform="translate(0 801)">
+  <rect x="30" y="6" width="190" height="66" rx="22" fill="#d4dff3"/>
+  <text x="125" y="51" class="label">最后一窗</text>
+  <rect x="250" width="800" height="78" rx="14" fill="white" stroke="#08152d" stroke-width="3"/>
+  <path d="M330 0v78M410 0v78M490 0v78M570 0v78M650 0v78M730 0v78M810 0v78M890 0v78M970 0v78" stroke="#08152d" stroke-width="2"/>
+  <rect x="810" y="-1" width="240" height="80" rx="14" stroke="#0645ad" stroke-width="6" fill="#d6e9ff"/>
+  <path d="M890 2v74m80 -74v74" stroke="#4877bf" stroke-width="2"/>
+  <text x="290" y="54" class="char">c</text><text x="370" y="54" class="char">b</text><text x="450" y="54" class="char">a</text><text x="530" y="54" class="char">e</text><text x="610" y="54" class="char">b</text><text x="690" y="54" class="char">a</text><text x="770" y="54" class="char">b</text><text x="850" y="54" class="char">a</text><text x="930" y="54" class="char">c</text><text x="1010" y="54" class="char">d</text>
+  <g transform="translate(850 91)"><path d="M-10 11L0 0L10 11M0 0V26" fill="none" stroke="#08152d" stroke-width="4" stroke-linecap="round"/><text x="0" y="59" class="ptr">i</text></g><g transform="translate(1010 91)"><path d="M-10 11L0 0L10 11M0 0V26" fill="none" stroke="#08152d" stroke-width="4" stroke-linecap="round"/><text x="0" y="59" class="ptr">j</text></g>
+  <rect x="1100" y="-10" width="336" height="120" rx="21" fill="white" stroke="#81a2df" stroke-width="2.5" stroke-dasharray="10 7"/>
+  <text x="1140" y="34" class="num">1</text><text x="1204" y="34" class="num">0</text><text x="1268" y="34" class="num">1</text><text x="1332" y="34" class="num">1</text><text x="1396" y="34" class="num">0</text>
+  <text x="1268" y="85" class="note">不匹配</text>
+  
+</g>
+<rect x="486" y="969" width="328" height="70" rx="22" fill="#d6e9ff"/>
+<text x="650" y="1015" class="hit">返回  [0, 6]</text>
+</svg>
