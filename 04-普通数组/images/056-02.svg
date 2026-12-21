@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="306" viewBox="0 0 800 306" role="img" aria-labelledby="title desc">
+  <title id="title">闭区间 [a,b] 和 [c,d] 的重叠条件</title>
+  <desc id="desc">图示 a 小于 c 小于 b 小于 d，重叠部分为 [c,b]。两个闭区间重叠当且仅当 a ≤ d 且 c ≤ b，端点相接也算重叠。</desc>
+  <style>
+    text { text-anchor:middle; font:italic 28px Georgia,serif; fill:#07132d }
+    .condition { fill:#0645ad; font-size:30px }
+    .line { stroke:#142b50; stroke-width:7; stroke-linecap:round }
+  </style>
+  <rect width="800" height="306" fill="white"/>
+  <rect x="292" y="108" width="216" height="90" fill="#d6e9ff"/>
+  <path d="M76 52V91 M724 52V181 M292 125V254 M508 125V254" fill="none" stroke="#91aed9" stroke-width="2" stroke-dasharray="5 5"/>
+  <path d="M76 47H724l-11-7m11 7-11 7 M292 259H508l-11-7m11 7-11 7" fill="none" stroke="#2762b6" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <text class="condition" x="400" y="33">a ≤ d</text>
+  <text class="condition" x="400" y="292">c ≤ b</text>
+  <path class="line" d="M76 108H508 M292 198H724"/>
+  <path d="M292 108H508 M292 198H508" stroke="#0645ad" stroke-width="7"/>
+  <g fill="#142b50">
+    <circle cx="76" cy="108" r="8"/><circle cx="724" cy="198" r="8"/>
+  </g>
+  <g fill="#0645ad">
+    <circle cx="508" cy="108" r="8"/><circle cx="292" cy="198" r="8"/>
+  </g>
+  <text x="76" y="144">a</text><text x="508" y="90">b</text>
+  <text x="292" y="181">c</text><text x="724" y="234">d</text>
+  <text x="400" y="162" style="font: bold 23px 'Microsoft YaHei',sans-serif;fill:#0645ad">重叠部分</text>
+</svg>

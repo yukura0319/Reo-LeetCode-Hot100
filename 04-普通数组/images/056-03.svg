@@ -1,0 +1,38 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="558" viewBox="0 0 1100 558" role="img" aria-labelledby="title desc">
+<title id="title">合并区间时，何时可以停止比较？</title>
+<desc id="desc">按左端点排序后，3 大于等于 2，前两个区间合并为 [1, 6]。6 小于 8，后续左端点都至少为 8，因此 [1, 6] 可以确定，无需再与 [15, 18] 比较。</desc>
+<style>
+text {font:23px Arial,"Microsoft YaHei","Noto Sans CJK SC",sans-serif;fill:#101e37;text-anchor:middle}
+.bold,.blue {font-weight:bold}
+.blue {fill:#0645ad}
+.muted {fill:#526784;font-size:21px}
+.tick {fill:#425674;font-size:20px}
+</style>
+<rect width="1100" height="558" fill="white"/>
+<text x="550" y="41" class="bold">按左端点排序　 [1, 3]　 [2, 6]　 [8, 10]　 [15, 18]</text>
+<path d="M190 96H1050" stroke="#9daec6" stroke-width="2"/>
+<text x="208" y="84" class="tick">1</text><path d="M208 96V435" stroke="#c4d2e6" stroke-width="1.5" stroke-dasharray="5 6"/>
+<text x="256" y="84" class="tick">2</text><path d="M256 96V435" stroke="#c4d2e6" stroke-width="1.5" stroke-dasharray="5 6"/>
+<text x="304" y="84" class="tick">3</text><path d="M304 96V435" stroke="#c4d2e6" stroke-width="1.5" stroke-dasharray="5 6"/>
+<text x="448" y="84" class="tick">6</text><path d="M448 96V435" stroke="#c4d2e6" stroke-width="1.5" stroke-dasharray="5 6"/>
+<text x="544" y="84" class="tick">8</text><path d="M544 96V435" stroke="#c4d2e6" stroke-width="1.5" stroke-dasharray="5 6"/>
+<text x="640" y="84" class="tick">10</text><path d="M640 96V435" stroke="#c4d2e6" stroke-width="1.5" stroke-dasharray="5 6"/>
+<text x="880" y="84" class="tick">15</text><path d="M880 96V435" stroke="#c4d2e6" stroke-width="1.5" stroke-dasharray="5 6"/>
+<text x="1024" y="84" class="tick">18</text><path d="M1024 96V435" stroke="#c4d2e6" stroke-width="1.5" stroke-dasharray="5 6"/>
+<rect x="22" y="147" width="148" height="50" rx="16" fill="#d4dff3"/><text x="96" y="180" class="bold">第一次比较</text>
+<rect x="256" y="142" width="48" height="62" fill="#b8d8ff"/>
+<g fill="#0645ad"><path d="M208 142H304" stroke="#0645ad" stroke-width="7"/><circle cx="208" cy="142" r="8"/><circle cx="304" cy="142" r="8"/></g><g fill="#0645ad"><path d="M256 204H448" stroke="#0645ad" stroke-width="7"/><circle cx="256" cy="204" r="8"/><circle cx="448" cy="204" r="8"/></g>
+<text x="359" y="150" class="blue">[1, 3]</text><text x="503" y="212" class="blue">[2, 6]</text>
+<rect x="631" y="124" width="393" height="99" rx="17" fill="#fff" stroke="#81a2df" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="827" y="163" class="bold">3 ≥ 2，两个区间重叠</text><text x="827" y="201" class="blue">合并为 [1, 6]</text>
+<path d="M317 228h22v17h13l-24 23-24-23h13z" fill="#a4bfec"/>
+<rect x="22" y="305" width="148" height="50" rx="16" fill="#d4dff3"/><text x="96" y="338" class="bold">第二次比较</text>
+<rect x="544" y="271" width="505" height="167" rx="13" fill="#ecf3fe"/>
+<text x="328" y="307" class="blue">[1, 6]</text><text x="592" y="307" class="bold">[8, 10]</text><text x="952" y="307" class="muted">[15, 18]</text>
+<g fill="#0645ad"><path d="M208 335H448" stroke="#0645ad" stroke-width="7"/><circle cx="208" cy="335" r="8"/><circle cx="448" cy="335" r="8"/></g><g fill="#142b50"><path d="M544 335H640" stroke="#142b50" stroke-width="7"/><circle cx="544" cy="335" r="8"/><circle cx="640" cy="335" r="8"/></g><g fill="#788ba6"><path d="M880 335H1024" stroke="#788ba6" stroke-width="7"/><circle cx="880" cy="335" r="8"/><circle cx="1024" cy="335" r="8"/></g>
+<path d="M448 349v13h96v-13" stroke="#0645ad" stroke-width="2.5" fill="none"/>
+<text x="496" y="394" class="blue">6 &lt; 8</text><text x="328" y="394" class="blue">确定保留</text><text x="952" y="394" class="muted">无需再与 [1, 6] 比较</text>
+<rect x="22" y="463" width="1056" height="72" rx="18" fill="#d6e9ff"/>
+<text x="550" y="507" class="blue">后续区间的左端点都 ≥ 8，已经超过 6，所以 [1, 6] 可以确定下来。</text>
+</svg>
+
