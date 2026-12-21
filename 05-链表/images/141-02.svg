@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="866" viewBox="0 0 1100 866" role="img" aria-labelledby="title desc">
+<title id="title">环形链表 · 快慢指针如何相遇</title>
+<desc id="desc">节点 5 指回 3。两个指针从 1 出发，第一轮分别到 2 和 3，第二轮到 3 和 5。第三轮 slow 从 3 到 4，fast 从 5 经 3 到 4，指向同一节点。</desc>
+<style>
+text{font-family:Arial,"Microsoft YaHei","Noto Sans CJK SC",sans-serif;font-size:22px;fill:#102442}
+.heading{font-size:30px;font-weight:bold}
+.slow{fill:#1956b8;font-weight:bold}
+.fast{fill:#bd4d08;font-weight:bold}
+.center{text-anchor:middle;font-weight:bold}
+.number{font-size:27px}
+.green{fill:#087558;font-weight:bold}
+</style>
+<defs>
+<marker id="arrow" markerWidth="5" markerHeight="5" refX="4.8" refY="2.5" orient="auto"><path d="M0 0L5 2.5L0 5Z" fill="#506481"/></marker>
+<marker id="back" markerWidth="5" markerHeight="5" refX="4.8" refY="2.5" orient="auto"><path d="M0 0L5 2.5L0 5Z" fill="#cd5911"/></marker>
+</defs>
+<rect width="1100" height="866" fill="white"/>
+<text x="34" y="49" class="heading">环形链表 · 快慢指针如何相遇？</text>
+<text x="620" y="47" class="slow">slow 每轮走 1 步</text>
+<text x="858" y="47" class="fast">fast 每轮走 2 步</text>
+<g transform="translate(0 173)">
+<rect x="20" y="-94" width="1060" height="173" rx="18" fill="#f7f9fd"/>
+<text x="46" y="-41" font-weight="bold">初始 · 同一起点</text>
+<text x="46" y="2" class="slow">slow</text><text x="126" y="2" class="slow">1</text>
+<text x="46" y="40" class="fast">fast</text><text x="126" y="40" class="fast">1</text>
+<path d="M310 -62V49" stroke="#d2ddea" stroke-width="2"/>
+<path d="M1010 29V41Q1010 58 993 58H707Q690 58 690 41V30" stroke="#506481" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+<path d="M399 0h101" stroke="#506481" stroke-width="3" marker-end="url(#arrow)"/>
+<circle cx="370" r="28" fill="#e3ebf8" stroke="#506481" stroke-width="3"/><text x="370" y="9" class="center number">1</text>
+<g transform="translate(336 -59)"><text class="center slow">slow</text><path d="M0 6L19 24" stroke="#1956b8" stroke-width="3"/><path d="M-6 -9L0 1L6 -9Z" transform="translate(19 25) rotate(-46)" fill="#1956b8"/></g>
+<g transform="translate(404 -59)"><text class="center fast">fast</text><path d="M0 6L-19 24" stroke="#cd5911" stroke-width="3"/><path d="M-6 -9L0 1L6 -9Z" transform="translate(-19 25) rotate(46)" fill="#cd5911"/></g>
+<path d="M559 0h101" stroke="#506481" stroke-width="3" marker-end="url(#arrow)"/>
+<circle cx="530" r="28" fill="white" stroke="#8292aa" stroke-width="3"/><text x="530" y="9" class="center number">2</text>
+<path d="M719 0h101" stroke="#506481" stroke-width="3" marker-end="url(#arrow)"/>
+<circle cx="690" r="28" fill="white" stroke="#8292aa" stroke-width="3"/><text x="690" y="9" class="center number">3</text>
+<path d="M879 0h101" stroke="#506481" stroke-width="3" marker-end="url(#arrow)"/>
+<circle cx="850" r="28" fill="white" stroke="#8292aa" stroke-width="3"/><text x="850" y="9" class="center number">4</text>
+<circle cx="1010" r="28" fill="white" stroke="#8292aa" stroke-width="3"/><text x="1010" y="9" class="center number">5</text>
+</g>
+<g transform="translate(0 354)">
+<rect x="20" y="-94" width="1060" height="173" rx="18" fill="#f1f5fb"/>
+<text x="46" y="-41" font-weight="bold">第 1 轮</text>
+<text x="46" y="2" class="slow">slow</text><text x="126" y="2" class="slow">1 → 2</text>
+<text x="46" y="40" class="fast">fast</text><text x="126" y="40" class="fast">1 → 2 → 3</text>
+<path d="M310 -62V49" stroke="#d2ddea" stroke-width="2"/>
+<path d="M1010 29V41Q1010 58 993 58H707Q690 58 690 41V30" stroke="#506481" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+<path d="M399 0h101" stroke="#506481" stroke-width="3" marker-end="url(#arrow)"/>
+<circle cx="370" r="28" fill="white" stroke="#8292aa" stroke-width="3"/><text x="370" y="9" class="center number">1</text>
+<path d="M559 0h101" stroke="#506481" stroke-width="3" marker-end="url(#arrow)"/>
+<circle cx="530" r="28" fill="#dcecff" stroke="#1956b8" stroke-width="3"/><text x="530" y="9" class="center number">2</text>
+<g transform="translate(530 -59)"><text class="center slow">slow</text><path d="M0 6L0 24" stroke="#1956b8" stroke-width="3"/><path d="M-6 -9L0 1L6 -9Z" transform="translate(0 25) rotate(0)" fill="#1956b8"/></g>
+<path d="M719 0h101" stroke="#506481" stroke-width="3" marker-end="url(#arrow)"/>
+<circle cx="690" r="28" fill="#ffebd5" stroke="#cd5911" stroke-width="3"/><text x="690" y="9" class="center number">3</text>
+<g transform="translate(690 -59)"><text class="center fast">fast</text><path d="M0 6L0 24" stroke="#cd5911" stroke-width="3"/><path d="M-6 -9L0 1L6 -9Z" transform="translate(0 25) rotate(0)" fill="#cd5911"/></g>
+<path d="M879 0h101" stroke="#506481" stroke-width="3" marker-end="url(#arrow)"/>
+<circle cx="850" r="28" fill="white" stroke="#8292aa" stroke-width="3"/><text x="850" y="9" class="center number">4</text>
+<circle cx="1010" r="28" fill="white" stroke="#8292aa" stroke-width="3"/><text x="1010" y="9" class="center number">5</text>
+</g>
+<g transform="translate(0 535)">
+<rect x="20" y="-94" width="1060" height="173" rx="18" fill="#f7f9fd"/>
+<text x="46" y="-41" font-weight="bold">第 2 轮</text>
+<text x="46" y="2" class="slow">slow</text><text x="126" y="2" class="slow">2 → 3</text>
+<text x="46" y="40" class="fast">fast</text><text x="126" y="40" class="fast">3 → 4 → 5</text>
+<path d="M310 -62V49" stroke="#d2ddea" stroke-width="2"/>
+<path d="M1010 29V41Q1010 58 993 58H707Q690 58 690 41V30" stroke="#506481" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+<path d="M399 0h101" stroke="#506481" stroke-width="3" marker-end="url(#arrow)"/>
+<circle cx="370" r="28" fill="white" stroke="#8292aa" stroke-width="3"/><text x="370" y="9" class="center number">1</text>
+<path d="M559 0h101" stroke="#506481" stroke-width="3" marker-end="url(#arrow)"/>
+<circle cx="530" r="28" fill="white" stroke="#8292aa" stroke-width="3"/><text x="530" y="9" class="center number">2</text>
+<path d="M719 0h101" stroke="#506481" stroke-width="3" marker-end="url(#arrow)"/>
+<circle cx="690" r="28" fill="#dcecff" stroke="#1956b8" stroke-width="3"/><text x="690" y="9" class="center number">3</text>
+<g transform="translate(690 -59)"><text class="center slow">slow</text><path d="M0 6L0 24" stroke="#1956b8" stroke-width="3"/><path d="M-6 -9L0 1L6 -9Z" transform="translate(0 25) rotate(0)" fill="#1956b8"/></g>
+<path d="M879 0h101" stroke="#506481" stroke-width="3" marker-end="url(#arrow)"/>
+<circle cx="850" r="28" fill="white" stroke="#8292aa" stroke-width="3"/><text x="850" y="9" class="center number">4</text>
+<circle cx="1010" r="28" fill="#ffebd5" stroke="#cd5911" stroke-width="3"/><text x="1010" y="9" class="center number">5</text>
+<g transform="translate(1010 -59)"><text class="center fast">fast</text><path d="M0 6L0 24" stroke="#cd5911" stroke-width="3"/><path d="M-6 -9L0 1L6 -9Z" transform="translate(0 25) rotate(0)" fill="#cd5911"/></g>
+</g>
+<g transform="translate(0 716)">
+<rect x="20" y="-94" width="1060" height="173" rx="18" fill="#eaf8f3"/>
+<text x="46" y="-41" font-weight="bold">第 3 轮 · 相遇</text>
+<text x="46" y="2" class="slow">slow</text><text x="126" y="2" class="slow">3 → 4</text>
+<text x="46" y="40" class="fast">fast</text><text x="126" y="40" class="fast">5 → 3 → 4</text>
+<path d="M310 -62V49" stroke="#d2ddea" stroke-width="2"/>
+<path d="M1010 29V41Q1010 58 993 58H707Q690 58 690 41V30" stroke="#cd5911" stroke-width="4" fill="none" marker-end="url(#back)"/>
+<path d="M399 0h101" stroke="#506481" stroke-width="3" marker-end="url(#arrow)"/>
+<circle cx="370" r="28" fill="white" stroke="#8292aa" stroke-width="3"/><text x="370" y="9" class="center number">1</text>
+<path d="M559 0h101" stroke="#506481" stroke-width="3" marker-end="url(#arrow)"/>
+<circle cx="530" r="28" fill="white" stroke="#8292aa" stroke-width="3"/><text x="530" y="9" class="center number">2</text>
+<path d="M719 0h101" stroke="#cd5911" stroke-width="3" marker-end="url(#back)"/>
+<circle cx="690" r="28" fill="white" stroke="#8292aa" stroke-width="3"/><text x="690" y="9" class="center number">3</text>
+<path d="M879 0h101" stroke="#506481" stroke-width="3" marker-end="url(#arrow)"/>
+<circle cx="850" r="28" fill="#c8f1e2" stroke="#087558" stroke-width="3"/><text x="850" y="9" class="center number">4</text>
+<g transform="translate(816 -59)"><text class="center slow">slow</text><path d="M0 6L19 24" stroke="#1956b8" stroke-width="3"/><path d="M-6 -9L0 1L6 -9Z" transform="translate(19 25) rotate(-46)" fill="#1956b8"/></g>
+<g transform="translate(884 -59)"><text class="center fast">fast</text><path d="M0 6L-19 24" stroke="#cd5911" stroke-width="3"/><path d="M-6 -9L0 1L6 -9Z" transform="translate(-19 25) rotate(46)" fill="#cd5911"/></g>
+<circle cx="1010" r="28" fill="white" stroke="#8292aa" stroke-width="3"/><text x="1010" y="9" class="center number">5</text>
+</g>
+<text x="550" y="840" class="center green">第 3 轮，两个指针都指向节点 4，slow is fast 成立，返回 True。</text>
+</svg>
