@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1470" height="1650" viewBox="0 0 1470 1650" role="img" aria-labelledby="title desc">
+<title id="title">最大子数组和 · 动态规划的九次计算</title>
+<desc id="desc">在下标 1 和 3 重新开始。以各位置结尾的最大和依次为 −2、1、−2、4、3、5、6、1、5。全局最大和为 6，对应下标 3 到 6。</desc>
+<style>
+text {font: 30px Arial, "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; text-anchor:middle; fill:#07132d}
+.label,.hit,.formula {font-weight:bold}
+.digit,.best {font-size:36px;font-weight:bold}
+.ptr {font-size:25px;font-weight:bold;font-style:italic}
+.calc {font-size:28px;fill:#405576}
+.hit,.best,.formula {fill:#0645ad}
+.formula {font-size:34px}
+</style>
+<rect width="1470" height="1650" fill="white"/>
+<text x="205" y="60" class="digit">最大子数组和</text>
+<rect x="48" y="91" width="56" height="35" rx="8" fill="#d6e9ff" stroke="#0645ad" stroke-width="4"/>
+<text x="435" y="119" class="calc">蓝框表示以 i 结尾、和最大的连续子数组</text>
+<text x="1115" y="119" class="calc">全局最大和取所有 dp[i] 中的最大值</text>
+<path d="M28 150H1438" stroke="#ccd9ee" stroke-width="2"/>
+<text x="105" y="200" class="label">选择</text><text x="248" y="200" class="calc">0</text><text x="324" y="200" class="calc">1</text><text x="400" y="200" class="calc">2</text><text x="476" y="200" class="calc">3</text><text x="552" y="200" class="calc">4</text><text x="628" y="200" class="calc">5</text><text x="704" y="200" class="calc">6</text><text x="780" y="200" class="calc">7</text><text x="856" y="200" class="calc">8</text><text x="1090" y="200" class="label">以 i 结尾的最大和</text><text x="1349" y="200" class="label">全局最大和</text>
+  <g transform="translate(0 238)">
+    <rect x="28" y="4" width="154" height="58" rx="19" fill="#d4dff3"/>
+    <text x="105" y="43" class="label">初始化</text>
+    <rect x="210" width="684" height="66" rx="13" fill="white" stroke="#08152d" stroke-width="3"/>
+    <rect x="210" width="76" height="66" rx="12" stroke="#0645ad" stroke-width="5" fill="#d6e9ff"/>
+    <text x="248" y="45" class="digit">−2</text><text x="324" y="45" class="digit">1</text><path d="M362 2v62" stroke="#08152d" stroke-width="2"/><text x="400" y="45" class="digit">−3</text><path d="M438 2v62" stroke="#08152d" stroke-width="2"/><text x="476" y="45" class="digit">4</text><path d="M514 2v62" stroke="#08152d" stroke-width="2"/><text x="552" y="45" class="digit">−1</text><path d="M590 2v62" stroke="#08152d" stroke-width="2"/><text x="628" y="45" class="digit">2</text><path d="M666 2v62" stroke="#08152d" stroke-width="2"/><text x="704" y="45" class="digit">1</text><path d="M742 2v62" stroke="#08152d" stroke-width="2"/><text x="780" y="45" class="digit">−5</text><path d="M818 2v62" stroke="#08152d" stroke-width="2"/><text x="856" y="45" class="digit">4</text>
+    <g transform="translate(248 77)">
+      <path d="M-9 10L0 0L9 10M0 0V21" fill="none" stroke="#08152d" stroke-width="4" stroke-linecap="round"/>
+      <text x="0" y="49" class="ptr">i = 0</text>
+    </g>
+    <text x="1090" y="20" class="calc">nums[0]</text>
+    <text x="1090" y="62" class="hit">dp[0] = −2</text>
+    <rect x="1260" y="-7" width="178" height="82" rx="18" stroke="#81a2df" stroke-width="2.5" stroke-dasharray="9 6" fill="#eef5ff"/>
+    <text x="1349" y="46" class="best">−2</text>
+    <path d="M95 82h20v17h14l-24 24-24-24h14z" fill="#a4bfec"/>
+  </g>
+  <g transform="translate(0 375)">
+    <rect x="28" y="4" width="154" height="58" rx="19" fill="#d4dff3"/>
+    <text x="105" y="43" class="label">重新开始</text>
+    <rect x="210" width="684" height="66" rx="13" fill="white" stroke="#08152d" stroke-width="3"/>
+    <rect x="286" width="76" height="66" rx="12" stroke="#0645ad" stroke-width="5" fill="#d6e9ff"/>
+    <text x="248" y="45" class="digit">−2</text><text x="324" y="45" class="digit">1</text><text x="400" y="45" class="digit">−3</text><path d="M438 2v62" stroke="#08152d" stroke-width="2"/><text x="476" y="45" class="digit">4</text><path d="M514 2v62" stroke="#08152d" stroke-width="2"/><text x="552" y="45" class="digit">−1</text><path d="M590 2v62" stroke="#08152d" stroke-width="2"/><text x="628" y="45" class="digit">2</text><path d="M666 2v62" stroke="#08152d" stroke-width="2"/><text x="704" y="45" class="digit">1</text><path d="M742 2v62" stroke="#08152d" stroke-width="2"/><text x="780" y="45" class="digit">−5</text><path d="M818 2v62" stroke="#08152d" stroke-width="2"/><text x="856" y="45" class="digit">4</text>
+    <g transform="translate(324 77)">
+      <path d="M-9 10L0 0L9 10M0 0V21" fill="none" stroke="#08152d" stroke-width="4" stroke-linecap="round"/>
+      <text x="0" y="49" class="ptr">i = 1</text>
+    </g>
+    <text x="1090" y="20" class="calc">max(1, −2 + 1)</text>
+    <text x="1090" y="62" class="hit">dp[1] = 1</text>
+    <rect x="1260" y="-7" width="178" height="82" rx="18" stroke="#81a2df" stroke-width="2.5" stroke-dasharray="9 6" fill="#eef5ff"/>
+    <text x="1349" y="46" class="best">1</text>
+    <path d="M95 82h20v17h14l-24 24-24-24h14z" fill="#a4bfec"/>
+  </g>
+  <g transform="translate(0 512)">
+    <rect x="28" y="4" width="154" height="58" rx="19" fill="#d4dff3"/>
+    <text x="105" y="43" class="label">续接</text>
+    <rect x="210" width="684" height="66" rx="13" fill="white" stroke="#08152d" stroke-width="3"/>
+    <rect x="286" width="152" height="66" rx="12" stroke="#0645ad" stroke-width="5" fill="#d6e9ff"/>
+    <text x="248" y="45" class="digit">−2</text><text x="324" y="45" class="digit">1</text><path d="M362 2v62" stroke="#4877bf" stroke-width="2"/><text x="400" y="45" class="digit">−3</text><text x="476" y="45" class="digit">4</text><path d="M514 2v62" stroke="#08152d" stroke-width="2"/><text x="552" y="45" class="digit">−1</text><path d="M590 2v62" stroke="#08152d" stroke-width="2"/><text x="628" y="45" class="digit">2</text><path d="M666 2v62" stroke="#08152d" stroke-width="2"/><text x="704" y="45" class="digit">1</text><path d="M742 2v62" stroke="#08152d" stroke-width="2"/><text x="780" y="45" class="digit">−5</text><path d="M818 2v62" stroke="#08152d" stroke-width="2"/><text x="856" y="45" class="digit">4</text>
+    <g transform="translate(400 77)">
+      <path d="M-9 10L0 0L9 10M0 0V21" fill="none" stroke="#08152d" stroke-width="4" stroke-linecap="round"/>
+      <text x="0" y="49" class="ptr">i = 2</text>
+    </g>
+    <text x="1090" y="20" class="calc">max(−3, 1 − 3)</text>
+    <text x="1090" y="62" class="hit">dp[2] = −2</text>
+    <rect x="1260" y="-7" width="178" height="82" rx="18" stroke="#81a2df" stroke-width="2.5" stroke-dasharray="9 6" fill="white"/>
+    <text x="1349" y="46" class="digit">1</text>
+    <path d="M95 82h20v17h14l-24 24-24-24h14z" fill="#a4bfec"/>
+  </g>
+  <g transform="translate(0 649)">
+    <rect x="28" y="4" width="154" height="58" rx="19" fill="#d4dff3"/>
+    <text x="105" y="43" class="label">重新开始</text>
+    <rect x="210" width="684" height="66" rx="13" fill="white" stroke="#08152d" stroke-width="3"/>
+    <rect x="438" width="76" height="66" rx="12" stroke="#0645ad" stroke-width="5" fill="#d6e9ff"/>
+    <text x="248" y="45" class="digit">−2</text><path d="M286 2v62" stroke="#08152d" stroke-width="2"/><text x="324" y="45" class="digit">1</text><path d="M362 2v62" stroke="#08152d" stroke-width="2"/><text x="400" y="45" class="digit">−3</text><text x="476" y="45" class="digit">4</text><text x="552" y="45" class="digit">−1</text><path d="M590 2v62" stroke="#08152d" stroke-width="2"/><text x="628" y="45" class="digit">2</text><path d="M666 2v62" stroke="#08152d" stroke-width="2"/><text x="704" y="45" class="digit">1</text><path d="M742 2v62" stroke="#08152d" stroke-width="2"/><text x="780" y="45" class="digit">−5</text><path d="M818 2v62" stroke="#08152d" stroke-width="2"/><text x="856" y="45" class="digit">4</text>
+    <g transform="translate(476 77)">
+      <path d="M-9 10L0 0L9 10M0 0V21" fill="none" stroke="#08152d" stroke-width="4" stroke-linecap="round"/>
+      <text x="0" y="49" class="ptr">i = 3</text>
+    </g>
+    <text x="1090" y="20" class="calc">max(4, −2 + 4)</text>
+    <text x="1090" y="62" class="hit">dp[3] = 4</text>
+    <rect x="1260" y="-7" width="178" height="82" rx="18" stroke="#81a2df" stroke-width="2.5" stroke-dasharray="9 6" fill="#eef5ff"/>
+    <text x="1349" y="46" class="best">4</text>
+    <path d="M95 82h20v17h14l-24 24-24-24h14z" fill="#a4bfec"/>
+  </g>
+  <g transform="translate(0 786)">
+    <rect x="28" y="4" width="154" height="58" rx="19" fill="#d4dff3"/>
+    <text x="105" y="43" class="label">续接</text>
+    <rect x="210" width="684" height="66" rx="13" fill="white" stroke="#08152d" stroke-width="3"/>
+    <rect x="438" width="152" height="66" rx="12" stroke="#0645ad" stroke-width="5" fill="#d6e9ff"/>
+    <text x="248" y="45" class="digit">−2</text><path d="M286 2v62" stroke="#08152d" stroke-width="2"/><text x="324" y="45" class="digit">1</text><path d="M362 2v62" stroke="#08152d" stroke-width="2"/><text x="400" y="45" class="digit">−3</text><text x="476" y="45" class="digit">4</text><path d="M514 2v62" stroke="#4877bf" stroke-width="2"/><text x="552" y="45" class="digit">−1</text><text x="628" y="45" class="digit">2</text><path d="M666 2v62" stroke="#08152d" stroke-width="2"/><text x="704" y="45" class="digit">1</text><path d="M742 2v62" stroke="#08152d" stroke-width="2"/><text x="780" y="45" class="digit">−5</text><path d="M818 2v62" stroke="#08152d" stroke-width="2"/><text x="856" y="45" class="digit">4</text>
+    <g transform="translate(552 77)">
+      <path d="M-9 10L0 0L9 10M0 0V21" fill="none" stroke="#08152d" stroke-width="4" stroke-linecap="round"/>
+      <text x="0" y="49" class="ptr">i = 4</text>
+    </g>
+    <text x="1090" y="20" class="calc">max(−1, 4 − 1)</text>
+    <text x="1090" y="62" class="hit">dp[4] = 3</text>
+    <rect x="1260" y="-7" width="178" height="82" rx="18" stroke="#81a2df" stroke-width="2.5" stroke-dasharray="9 6" fill="white"/>
+    <text x="1349" y="46" class="digit">4</text>
+    <path d="M95 82h20v17h14l-24 24-24-24h14z" fill="#a4bfec"/>
+  </g>
+  <g transform="translate(0 923)">
+    <rect x="28" y="4" width="154" height="58" rx="19" fill="#d4dff3"/>
+    <text x="105" y="43" class="label">续接</text>
+    <rect x="210" width="684" height="66" rx="13" fill="white" stroke="#08152d" stroke-width="3"/>
+    <rect x="438" width="228" height="66" rx="12" stroke="#0645ad" stroke-width="5" fill="#d6e9ff"/>
+    <text x="248" y="45" class="digit">−2</text><path d="M286 2v62" stroke="#08152d" stroke-width="2"/><text x="324" y="45" class="digit">1</text><path d="M362 2v62" stroke="#08152d" stroke-width="2"/><text x="400" y="45" class="digit">−3</text><text x="476" y="45" class="digit">4</text><path d="M514 2v62" stroke="#4877bf" stroke-width="2"/><text x="552" y="45" class="digit">−1</text><path d="M590 2v62" stroke="#4877bf" stroke-width="2"/><text x="628" y="45" class="digit">2</text><text x="704" y="45" class="digit">1</text><path d="M742 2v62" stroke="#08152d" stroke-width="2"/><text x="780" y="45" class="digit">−5</text><path d="M818 2v62" stroke="#08152d" stroke-width="2"/><text x="856" y="45" class="digit">4</text>
+    <g transform="translate(628 77)">
+      <path d="M-9 10L0 0L9 10M0 0V21" fill="none" stroke="#08152d" stroke-width="4" stroke-linecap="round"/>
+      <text x="0" y="49" class="ptr">i = 5</text>
+    </g>
+    <text x="1090" y="20" class="calc">max(2, 3 + 2)</text>
+    <text x="1090" y="62" class="hit">dp[5] = 5</text>
+    <rect x="1260" y="-7" width="178" height="82" rx="18" stroke="#81a2df" stroke-width="2.5" stroke-dasharray="9 6" fill="#eef5ff"/>
+    <text x="1349" y="46" class="best">5</text>
+    <path d="M95 82h20v17h14l-24 24-24-24h14z" fill="#a4bfec"/>
+  </g>
+  <g transform="translate(0 1060)">
+    <rect x="28" y="4" width="154" height="58" rx="19" fill="#d4dff3"/>
+    <text x="105" y="43" class="label">续接</text>
+    <rect x="210" width="684" height="66" rx="13" fill="white" stroke="#08152d" stroke-width="3"/>
+    <rect x="438" width="304" height="66" rx="12" stroke="#0645ad" stroke-width="5" fill="#d6e9ff"/>
+    <text x="248" y="45" class="digit">−2</text><path d="M286 2v62" stroke="#08152d" stroke-width="2"/><text x="324" y="45" class="digit">1</text><path d="M362 2v62" stroke="#08152d" stroke-width="2"/><text x="400" y="45" class="digit">−3</text><text x="476" y="45" class="digit">4</text><path d="M514 2v62" stroke="#4877bf" stroke-width="2"/><text x="552" y="45" class="digit">−1</text><path d="M590 2v62" stroke="#4877bf" stroke-width="2"/><text x="628" y="45" class="digit">2</text><path d="M666 2v62" stroke="#4877bf" stroke-width="2"/><text x="704" y="45" class="digit">1</text><text x="780" y="45" class="digit">−5</text><path d="M818 2v62" stroke="#08152d" stroke-width="2"/><text x="856" y="45" class="digit">4</text>
+    <g transform="translate(704 77)">
+      <path d="M-9 10L0 0L9 10M0 0V21" fill="none" stroke="#08152d" stroke-width="4" stroke-linecap="round"/>
+      <text x="0" y="49" class="ptr">i = 6</text>
+    </g>
+    <text x="1090" y="20" class="calc">max(1, 5 + 1)</text>
+    <text x="1090" y="62" class="hit">dp[6] = 6</text>
+    <rect x="1260" y="-7" width="178" height="82" rx="18" stroke="#81a2df" stroke-width="2.5" stroke-dasharray="9 6" fill="#eef5ff"/>
+    <text x="1349" y="46" class="best">6</text>
+    <path d="M95 82h20v17h14l-24 24-24-24h14z" fill="#a4bfec"/>
+  </g>
+  <g transform="translate(0 1197)">
+    <rect x="28" y="4" width="154" height="58" rx="19" fill="#d4dff3"/>
+    <text x="105" y="43" class="label">续接</text>
+    <rect x="210" width="684" height="66" rx="13" fill="white" stroke="#08152d" stroke-width="3"/>
+    <rect x="438" width="380" height="66" rx="12" stroke="#0645ad" stroke-width="5" fill="#d6e9ff"/>
+    <text x="248" y="45" class="digit">−2</text><path d="M286 2v62" stroke="#08152d" stroke-width="2"/><text x="324" y="45" class="digit">1</text><path d="M362 2v62" stroke="#08152d" stroke-width="2"/><text x="400" y="45" class="digit">−3</text><text x="476" y="45" class="digit">4</text><path d="M514 2v62" stroke="#4877bf" stroke-width="2"/><text x="552" y="45" class="digit">−1</text><path d="M590 2v62" stroke="#4877bf" stroke-width="2"/><text x="628" y="45" class="digit">2</text><path d="M666 2v62" stroke="#4877bf" stroke-width="2"/><text x="704" y="45" class="digit">1</text><path d="M742 2v62" stroke="#4877bf" stroke-width="2"/><text x="780" y="45" class="digit">−5</text><text x="856" y="45" class="digit">4</text>
+    <g transform="translate(780 77)">
+      <path d="M-9 10L0 0L9 10M0 0V21" fill="none" stroke="#08152d" stroke-width="4" stroke-linecap="round"/>
+      <text x="0" y="49" class="ptr">i = 7</text>
+    </g>
+    <text x="1090" y="20" class="calc">max(−5, 6 − 5)</text>
+    <text x="1090" y="62" class="hit">dp[7] = 1</text>
+    <rect x="1260" y="-7" width="178" height="82" rx="18" stroke="#81a2df" stroke-width="2.5" stroke-dasharray="9 6" fill="white"/>
+    <text x="1349" y="46" class="digit">6</text>
+    <path d="M95 82h20v17h14l-24 24-24-24h14z" fill="#a4bfec"/>
+  </g>
+  <g transform="translate(0 1334)">
+    <rect x="28" y="4" width="154" height="58" rx="19" fill="#d4dff3"/>
+    <text x="105" y="43" class="label">续接</text>
+    <rect x="210" width="684" height="66" rx="13" fill="white" stroke="#08152d" stroke-width="3"/>
+    <rect x="438" width="456" height="66" rx="12" stroke="#0645ad" stroke-width="5" fill="#d6e9ff"/>
+    <text x="248" y="45" class="digit">−2</text><path d="M286 2v62" stroke="#08152d" stroke-width="2"/><text x="324" y="45" class="digit">1</text><path d="M362 2v62" stroke="#08152d" stroke-width="2"/><text x="400" y="45" class="digit">−3</text><text x="476" y="45" class="digit">4</text><path d="M514 2v62" stroke="#4877bf" stroke-width="2"/><text x="552" y="45" class="digit">−1</text><path d="M590 2v62" stroke="#4877bf" stroke-width="2"/><text x="628" y="45" class="digit">2</text><path d="M666 2v62" stroke="#4877bf" stroke-width="2"/><text x="704" y="45" class="digit">1</text><path d="M742 2v62" stroke="#4877bf" stroke-width="2"/><text x="780" y="45" class="digit">−5</text><path d="M818 2v62" stroke="#4877bf" stroke-width="2"/><text x="856" y="45" class="digit">4</text>
+    <g transform="translate(856 77)">
+      <path d="M-9 10L0 0L9 10M0 0V21" fill="none" stroke="#08152d" stroke-width="4" stroke-linecap="round"/>
+      <text x="0" y="49" class="ptr">i = 8</text>
+    </g>
+    <text x="1090" y="20" class="calc">max(4, 1 + 4)</text>
+    <text x="1090" y="62" class="hit">dp[8] = 5</text>
+    <rect x="1260" y="-7" width="178" height="82" rx="18" stroke="#81a2df" stroke-width="2.5" stroke-dasharray="9 6" fill="white"/>
+    <text x="1349" y="46" class="digit">6</text>
+    
+  </g>
+<path d="M28 1475H1438" stroke="#ccd9ee" stroke-width="2"/>
+<g transform="translate(0 1510)">
+  <text x="105" y="44" class="label">最终结果</text>
+  <rect x="210" width="684" height="66" rx="13" fill="white" stroke="#08152d" stroke-width="3"/>
+    <rect x="438" width="304" height="66" rx="12" stroke="#0645ad" stroke-width="5" fill="#d6e9ff"/>
+    <text x="248" y="45" class="digit">−2</text><path d="M286 2v62" stroke="#08152d" stroke-width="2"/><text x="324" y="45" class="digit">1</text><path d="M362 2v62" stroke="#08152d" stroke-width="2"/><text x="400" y="45" class="digit">−3</text><text x="476" y="45" class="digit">4</text><path d="M514 2v62" stroke="#4877bf" stroke-width="2"/><text x="552" y="45" class="digit">−1</text><path d="M590 2v62" stroke="#4877bf" stroke-width="2"/><text x="628" y="45" class="digit">2</text><path d="M666 2v62" stroke="#4877bf" stroke-width="2"/><text x="704" y="45" class="digit">1</text><text x="780" y="45" class="digit">−5</text><path d="M818 2v62" stroke="#08152d" stroke-width="2"/><text x="856" y="45" class="digit">4</text>
+  <text x="1187" y="45" class="formula">4 − 1 + 2 + 1 = 6</text>
+  <text x="552" y="115" class="hit">下标 3 到 6</text><text x="1187" y="115" class="hit">返回 6</text>
+</g>
+</svg>
