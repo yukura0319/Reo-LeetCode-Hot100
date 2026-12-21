@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="990" viewBox="0 0 1320 990" role="img" aria-labelledby="title desc">
+<title id="title">反转链表 · 将节点 3 插到 2 → 1 的头部</title>
+<desc id="desc">四幅图分别显示执行每行代码后的状态。先保存节点 4，再让 3 指向 2，然后把新链表头移到 3，最后继续处理 4。节点位置固定，箭头表示指向。</desc>
+<defs><marker id="navy" markerWidth="5" markerHeight="5" refX="4.5" refY="2.5" orient="auto"><path d="M0 0L5 2.5L0 5Z" fill="#405576"/></marker><marker id="orange" markerWidth="5" markerHeight="5" refX="4.5" refY="2.5" orient="auto"><path d="M0 0L5 2.5L0 5Z" fill="#cd5911"/></marker></defs>
+<style>
+text{font:24px Arial,"Microsoft YaHei","Noto Sans CJK SC",sans-serif;text-anchor:middle;fill:#102442}
+.title,.num,.ptr,.active{font-weight:bold}
+.num{font-size:30px}
+.note{font-size:21px;fill:#405576}
+.code{font:bold 23px Consolas,monospace;fill:#0645ad}
+.active{fill:#bd4d08}
+.nil,.done,.rest,.focus{stroke-width:3}
+.nil{stroke:#aab8cc;stroke-dasharray:6 4;fill:#f5f8fc}
+.done{stroke:#1956b8;fill:#dcecff}
+.focus{stroke:#cd5911;fill:#ffebd5}
+.rest{stroke:#506481;fill:white}
+</style>
+<rect width="1320" height="990" fill="white"/>
+<text x="660" y="46" class="num">反转链表 · 把节点 3 插到 2 → 1 的前面</text>
+<g transform="translate(0 175)">
+<rect x="24" y="-74" width="332" height="151" rx="19" fill="#f0f5fe"/>
+<text x="190" y="-32" class="title">1. 保存下一个节点</text>
+<text x="190" y="12" class="code">temp = cur.next</text>
+<text x="190" y="54" class="note">用 temp 记住节点 4</text>
+<rect x="407" y="-29" width="86" height="58" rx="16" class="nil"/><text x="450" y="9" class="note">None</text>
+<rect x="548" y="-29" width="64" height="58" rx="16" class="done"/><text x="580" y="9" class="num">1</text>
+<rect x="678" y="-29" width="64" height="58" rx="16" class="done"/><text x="710" y="9" class="num">2</text>
+<rect x="808" y="-29" width="64" height="58" rx="16" class="focus"/><text x="840" y="9" class="num">3</text>
+<rect x="938" y="-29" width="64" height="58" rx="16" class="rest"/><text x="970" y="9" class="num">4</text>
+<rect x="1068" y="-29" width="64" height="58" rx="16" class="rest"/><text x="1100" y="9" class="num">5</text>
+<rect x="1187" y="-29" width="86" height="58" rx="16" class="nil"/><text x="1230" y="9" class="note">None</text>
+<path d="M546 0L499 0" stroke="#405576" stroke-width="3.5" marker-end="url(#navy)"/><path d="M676 0L618 0" stroke="#405576" stroke-width="3.5" marker-end="url(#navy)"/>
+<path d="M1004 0L1062 0" stroke="#405576" stroke-width="3.5" marker-end="url(#navy)"/><path d="M1134 0L1181 0" stroke="#405576" stroke-width="3.5" marker-end="url(#navy)"/>
+<path d="M874 0L932 0" stroke="#405576" stroke-width="3.5" marker-end="url(#navy)"/>
+<text x="710" y="-70" class="ptr">new_head</text><path d="M710 -61L710 -36" stroke="#405576" stroke-width="3.5" marker-end="url(#navy)"/>
+<text x="840" y="-70" class="ptr">cur</text><path d="M840 -61L840 -36" stroke="#405576" stroke-width="3.5" marker-end="url(#navy)"/>
+<text x="970" y="90" class="active">temp</text><path d="M970 65L970 36" stroke="#cd5911" stroke-width="3.5" marker-end="url(#orange)"/>
+<path d="M24 103H1296" stroke="#d8e3f4" stroke-width="2"/>
+</g>
+<g transform="translate(0 386)">
+<rect x="24" y="-74" width="332" height="151" rx="19" fill="#f0f5fe"/>
+<text x="190" y="-32" class="title">2. 反转节点 3 的连接</text>
+<text x="190" y="12" class="code">cur.next = new_head</text>
+<text x="190" y="54" class="note">让 3 指向 2，断开 3 到 4</text>
+<rect x="407" y="-29" width="86" height="58" rx="16" class="nil"/><text x="450" y="9" class="note">None</text>
+<rect x="548" y="-29" width="64" height="58" rx="16" class="done"/><text x="580" y="9" class="num">1</text>
+<rect x="678" y="-29" width="64" height="58" rx="16" class="done"/><text x="710" y="9" class="num">2</text>
+<rect x="808" y="-29" width="64" height="58" rx="16" class="focus"/><text x="840" y="9" class="num">3</text>
+<rect x="938" y="-29" width="64" height="58" rx="16" class="rest"/><text x="970" y="9" class="num">4</text>
+<rect x="1068" y="-29" width="64" height="58" rx="16" class="rest"/><text x="1100" y="9" class="num">5</text>
+<rect x="1187" y="-29" width="86" height="58" rx="16" class="nil"/><text x="1230" y="9" class="note">None</text>
+<path d="M546 0L499 0" stroke="#405576" stroke-width="3.5" marker-end="url(#navy)"/><path d="M676 0L618 0" stroke="#405576" stroke-width="3.5" marker-end="url(#navy)"/>
+<path d="M1004 0L1062 0" stroke="#405576" stroke-width="3.5" marker-end="url(#navy)"/><path d="M1134 0L1181 0" stroke="#405576" stroke-width="3.5" marker-end="url(#navy)"/>
+<path d="M806 0L748 0" stroke="#cd5911" stroke-width="3.5" marker-end="url(#orange)"/>
+<text x="710" y="-70" class="ptr">new_head</text><path d="M710 -61L710 -36" stroke="#405576" stroke-width="3.5" marker-end="url(#navy)"/>
+<text x="840" y="-70" class="ptr">cur</text><path d="M840 -61L840 -36" stroke="#405576" stroke-width="3.5" marker-end="url(#navy)"/>
+<text x="970" y="90" class="ptr">temp</text><path d="M970 65L970 36" stroke="#405576" stroke-width="3.5" marker-end="url(#navy)"/>
+<path d="M24 103H1296" stroke="#d8e3f4" stroke-width="2"/>
+</g>
+<g transform="translate(0 597)">
+<rect x="24" y="-74" width="332" height="151" rx="19" fill="#f0f5fe"/>
+<text x="190" y="-32" class="title">3. 更新新链表头</text>
+<text x="190" y="12" class="code">new_head = cur</text>
+<text x="190" y="54" class="note">让 new_head 指向 3</text>
+<rect x="407" y="-29" width="86" height="58" rx="16" class="nil"/><text x="450" y="9" class="note">None</text>
+<rect x="548" y="-29" width="64" height="58" rx="16" class="done"/><text x="580" y="9" class="num">1</text>
+<rect x="678" y="-29" width="64" height="58" rx="16" class="done"/><text x="710" y="9" class="num">2</text>
+<rect x="808" y="-29" width="64" height="58" rx="16" class="focus"/><text x="840" y="9" class="num">3</text>
+<rect x="938" y="-29" width="64" height="58" rx="16" class="rest"/><text x="970" y="9" class="num">4</text>
+<rect x="1068" y="-29" width="64" height="58" rx="16" class="rest"/><text x="1100" y="9" class="num">5</text>
+<rect x="1187" y="-29" width="86" height="58" rx="16" class="nil"/><text x="1230" y="9" class="note">None</text>
+<path d="M546 0L499 0" stroke="#405576" stroke-width="3.5" marker-end="url(#navy)"/><path d="M676 0L618 0" stroke="#405576" stroke-width="3.5" marker-end="url(#navy)"/>
+<path d="M1004 0L1062 0" stroke="#405576" stroke-width="3.5" marker-end="url(#navy)"/><path d="M1134 0L1181 0" stroke="#405576" stroke-width="3.5" marker-end="url(#navy)"/>
+<path d="M806 0L748 0" stroke="#405576" stroke-width="3.5" marker-end="url(#navy)"/>
+<text x="840" y="90" class="active">new_head</text><path d="M840 65L840 36" stroke="#cd5911" stroke-width="3.5" marker-end="url(#orange)"/>
+<text x="840" y="-70" class="ptr">cur</text><path d="M840 -61L840 -36" stroke="#405576" stroke-width="3.5" marker-end="url(#navy)"/>
+<text x="970" y="90" class="ptr">temp</text><path d="M970 65L970 36" stroke="#405576" stroke-width="3.5" marker-end="url(#navy)"/>
+<path d="M24 103H1296" stroke="#d8e3f4" stroke-width="2"/>
+</g>
+<g transform="translate(0 808)">
+<rect x="24" y="-74" width="332" height="151" rx="19" fill="#f0f5fe"/>
+<text x="190" y="-32" class="title">4. 继续遍历原链表</text>
+<text x="190" y="12" class="code">cur = temp</text>
+<text x="190" y="54" class="note">让 cur 移到节点 4</text>
+<rect x="407" y="-29" width="86" height="58" rx="16" class="nil"/><text x="450" y="9" class="note">None</text>
+<rect x="548" y="-29" width="64" height="58" rx="16" class="done"/><text x="580" y="9" class="num">1</text>
+<rect x="678" y="-29" width="64" height="58" rx="16" class="done"/><text x="710" y="9" class="num">2</text>
+<rect x="808" y="-29" width="64" height="58" rx="16" class="focus"/><text x="840" y="9" class="num">3</text>
+<rect x="938" y="-29" width="64" height="58" rx="16" class="rest"/><text x="970" y="9" class="num">4</text>
+<rect x="1068" y="-29" width="64" height="58" rx="16" class="rest"/><text x="1100" y="9" class="num">5</text>
+<rect x="1187" y="-29" width="86" height="58" rx="16" class="nil"/><text x="1230" y="9" class="note">None</text>
+<path d="M546 0L499 0" stroke="#405576" stroke-width="3.5" marker-end="url(#navy)"/><path d="M676 0L618 0" stroke="#405576" stroke-width="3.5" marker-end="url(#navy)"/>
+<path d="M1004 0L1062 0" stroke="#405576" stroke-width="3.5" marker-end="url(#navy)"/><path d="M1134 0L1181 0" stroke="#405576" stroke-width="3.5" marker-end="url(#navy)"/>
+<path d="M806 0L748 0" stroke="#405576" stroke-width="3.5" marker-end="url(#navy)"/>
+<text x="840" y="90" class="ptr">new_head</text><path d="M840 65L840 36" stroke="#405576" stroke-width="3.5" marker-end="url(#navy)"/>
+<text x="970" y="-70" class="active">cur</text><path d="M970 -61L970 -36" stroke="#cd5911" stroke-width="3.5" marker-end="url(#orange)"/>
+<text x="970" y="90" class="ptr">temp</text><path d="M970 65L970 36" stroke="#405576" stroke-width="3.5" marker-end="url(#navy)"/>
+
+</g>
+
+</svg>
