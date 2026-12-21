@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="808" viewBox="0 0 1280 808" role="img" aria-labelledby="title desc">
+<title id="title">相交链表 · 双指针换头法</title>
+<desc id="desc">蓝色为 A 独有节点，橙色为 B 独有节点，绿色为共享节点。第 6 步 pA 换到 B，第 7 步 pB 换到 A。第 8 步两个 1 是不同节点，第 9 步同时指向共享节点 8。</desc>
+<defs><marker id="arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#627798"/></marker></defs>
+<style>
+text{font:24px Arial,"Microsoft YaHei","Noto Sans CJK SC",sans-serif;text-anchor:middle;fill:#102442}
+.num{font-size:30px;font-weight:bold}
+.note{font-size:22px;fill:#435878}
+.A,.B,.C,.N{stroke-width:3}
+.A{fill:#dcecff;stroke:#1956b8}
+.B{fill:#ffeddb;stroke:#c96817}
+.C{fill:#d5f4ea;stroke:#07836b}
+.N{fill:#f2f5fa;stroke:#a7b6ce;stroke-dasharray:6 4}
+.green{fill:#006954;font-weight:bold}
+.label{font-weight:bold;fill:#184a96}
+</style>
+<rect width="1280" height="808" fill="white"/>
+<text x="640" y="49" class="num">相交链表 · 两个指针如何相遇</text>
+<text x="254" y="129" class="label">A</text><text x="112" y="269" class="num">B</text>
+<path d="M372 120H428" fill="none" stroke="#627798" stroke-width="3" marker-end="url(#arrow)"/><path d="M230 260H286" fill="none" stroke="#627798" stroke-width="3" marker-end="url(#arrow)"/><path d="M372 260H428" fill="none" stroke="#627798" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M512 120C568 120 558 182 622 182" fill="none" stroke="#627798" stroke-width="3" marker-end="url(#arrow)"/><path d="M512 260C568 260 558 198 622 198" fill="none" stroke="#627798" stroke-width="3" marker-end="url(#arrow)"/>
+<g transform="translate(332 120)"><rect x="-35" y="-30" width="70" height="60" rx="17" class="A"/><text x="0" y="9" class="num">4</text></g><g transform="translate(474 120)"><rect x="-35" y="-30" width="70" height="60" rx="17" class="A"/><text x="0" y="9" class="num">1</text></g>
+<g transform="translate(190 260)"><rect x="-35" y="-30" width="70" height="60" rx="17" class="B"/><text x="0" y="9" class="num">5</text></g><g transform="translate(332 260)"><rect x="-35" y="-30" width="70" height="60" rx="17" class="B"/><text x="0" y="9" class="num">6</text></g><g transform="translate(474 260)"><rect x="-35" y="-30" width="70" height="60" rx="17" class="B"/><text x="0" y="9" class="num">1</text></g>
+<g transform="translate(666 190)"><rect x="-35" y="-30" width="70" height="60" rx="17" class="C"/><text x="0" y="9" class="num">8</text></g><path d="M706 190h60" fill="none" stroke="#627798" stroke-width="3" marker-end="url(#arrow)"/><g transform="translate(808 190)"><rect x="-35" y="-30" width="70" height="60" rx="17" class="C"/><text x="0" y="9" class="num">4</text></g><path d="M848 190h60" fill="none" stroke="#627798" stroke-width="3" marker-end="url(#arrow)"/><g transform="translate(950 190)"><rect x="-35" y="-30" width="70" height="60" rx="17" class="C"/><text x="0" y="9" class="num">5</text></g><path d="M990 190h51" fill="none" stroke="#627798" stroke-width="3" marker-end="url(#arrow)"/><g transform="translate(1092 190)"><rect x="-43" y="-30" width="86" height="60" rx="17" class="N"/><text x="0" y="9" class="note">None</text></g>
+<text x="808" y="126" class="green">从节点 8 开始共享</text>
+<text x="808" y="270" class="note">蓝色为 A 独有，橙色为 B 独有</text>
+<path d="M40 327H1240" stroke="#ccd9ee" stroke-width="2"/>
+<text x="62" y="378" class="note">步数</text>
+<rect x="1013" y="347" width="98" height="281" rx="21" stroke="#92a6c4" fill="#f6f8fc" stroke-width="2" stroke-dasharray="7 5"/>
+<rect x="1127" y="347" width="98" height="281" rx="21" stroke="#07836b" fill="#ebfaf5" stroke-width="3"/>
+<text x="150" y="378" class="note">0</text><text x="264" y="378" class="note">1</text><text x="378" y="378" class="note">2</text><text x="492" y="378" class="note">3</text><text x="606" y="378" class="note">4</text><text x="720" y="378" class="note">5</text><text x="834" y="378" class="note">6</text><text x="948" y="378" class="note">7</text><text x="1062" y="378" class="note">8</text><text x="1176" y="378" class="green">9</text>
+<text x="62" y="457" class="num">pA</text><g transform="translate(150 447)"><rect x="-35" y="-30" width="70" height="60" rx="17" class="A"/><text x="0" y="9" class="num">4</text></g><path d="M189 447H222" fill="none" stroke="#627798" stroke-width="3" marker-end="url(#arrow)"/>
+<g transform="translate(264 447)"><rect x="-35" y="-30" width="70" height="60" rx="17" class="A"/><text x="0" y="9" class="num">1</text></g><path d="M303 447H336" fill="none" stroke="#627798" stroke-width="3" marker-end="url(#arrow)"/>
+<g transform="translate(378 447)"><rect x="-35" y="-30" width="70" height="60" rx="17" class="C"/><text x="0" y="9" class="num">8</text></g><path d="M417 447H450" fill="none" stroke="#627798" stroke-width="3" marker-end="url(#arrow)"/>
+<g transform="translate(492 447)"><rect x="-35" y="-30" width="70" height="60" rx="17" class="C"/><text x="0" y="9" class="num">4</text></g><path d="M531 447H564" fill="none" stroke="#627798" stroke-width="3" marker-end="url(#arrow)"/>
+<g transform="translate(606 447)"><rect x="-35" y="-30" width="70" height="60" rx="17" class="C"/><text x="0" y="9" class="num">5</text></g><path d="M645 447H669" fill="none" stroke="#627798" stroke-width="3" marker-end="url(#arrow)"/>
+<g transform="translate(720 447)"><rect x="-43" y="-30" width="86" height="60" rx="17" class="N"/><text x="0" y="9" class="note">None</text></g><path d="M767 447H792" fill="none" stroke="#627798" stroke-width="3" marker-end="url(#arrow)"/>
+<g transform="translate(834 447)"><rect x="-35" y="-30" width="70" height="60" rx="17" class="B"/><text x="0" y="9" class="num">5</text></g><path d="M873 447H906" fill="none" stroke="#627798" stroke-width="3" marker-end="url(#arrow)"/>
+<g transform="translate(948 447)"><rect x="-35" y="-30" width="70" height="60" rx="17" class="B"/><text x="0" y="9" class="num">6</text></g><path d="M987 447H1020" fill="none" stroke="#627798" stroke-width="3" marker-end="url(#arrow)"/>
+<g transform="translate(1062 447)"><rect x="-35" y="-30" width="70" height="60" rx="17" class="B"/><text x="0" y="9" class="num">1</text></g><path d="M1101 447H1134" fill="none" stroke="#627798" stroke-width="3" marker-end="url(#arrow)"/>
+<g transform="translate(1176 447)"><rect x="-35" y="-30" width="70" height="60" rx="17" class="C"/><text x="0" y="9" class="num">8</text></g>
+<text x="62" y="583" class="num">pB</text><g transform="translate(150 573)"><rect x="-35" y="-30" width="70" height="60" rx="17" class="B"/><text x="0" y="9" class="num">5</text></g><path d="M189 573H222" fill="none" stroke="#627798" stroke-width="3" marker-end="url(#arrow)"/>
+<g transform="translate(264 573)"><rect x="-35" y="-30" width="70" height="60" rx="17" class="B"/><text x="0" y="9" class="num">6</text></g><path d="M303 573H336" fill="none" stroke="#627798" stroke-width="3" marker-end="url(#arrow)"/>
+<g transform="translate(378 573)"><rect x="-35" y="-30" width="70" height="60" rx="17" class="B"/><text x="0" y="9" class="num">1</text></g><path d="M417 573H450" fill="none" stroke="#627798" stroke-width="3" marker-end="url(#arrow)"/>
+<g transform="translate(492 573)"><rect x="-35" y="-30" width="70" height="60" rx="17" class="C"/><text x="0" y="9" class="num">8</text></g><path d="M531 573H564" fill="none" stroke="#627798" stroke-width="3" marker-end="url(#arrow)"/>
+<g transform="translate(606 573)"><rect x="-35" y="-30" width="70" height="60" rx="17" class="C"/><text x="0" y="9" class="num">4</text></g><path d="M645 573H678" fill="none" stroke="#627798" stroke-width="3" marker-end="url(#arrow)"/>
+<g transform="translate(720 573)"><rect x="-35" y="-30" width="70" height="60" rx="17" class="C"/><text x="0" y="9" class="num">5</text></g><path d="M759 573H783" fill="none" stroke="#627798" stroke-width="3" marker-end="url(#arrow)"/>
+<g transform="translate(834 573)"><rect x="-43" y="-30" width="86" height="60" rx="17" class="N"/><text x="0" y="9" class="note">None</text></g><path d="M881 573H906" fill="none" stroke="#627798" stroke-width="3" marker-end="url(#arrow)"/>
+<g transform="translate(948 573)"><rect x="-35" y="-30" width="70" height="60" rx="17" class="A"/><text x="0" y="9" class="num">4</text></g><path d="M987 573H1020" fill="none" stroke="#627798" stroke-width="3" marker-end="url(#arrow)"/>
+<g transform="translate(1062 573)"><rect x="-35" y="-30" width="70" height="60" rx="17" class="A"/><text x="0" y="9" class="num">1</text></g><path d="M1101 573H1134" fill="none" stroke="#627798" stroke-width="3" marker-end="url(#arrow)"/>
+<g transform="translate(1176 573)"><rect x="-35" y="-30" width="70" height="60" rx="17" class="C"/><text x="0" y="9" class="num">8</text></g>
+<text x="834" y="518" class="note">换到 B ↑</text><text x="948" y="530" class="note">↓ 换到 A</text>
+<rect x="44" y="659" width="576" height="119" rx="22" fill="#f1f5fc"/>
+<text x="332" y="703" class="label">第 8 步 · 值相同，节点不同</text>
+<text x="332" y="747" class="note">pA 指向 B 的 1，pB 指向 A 的 1，继续走。</text>
+<rect x="641" y="659" width="595" height="119" rx="22" fill="#e5f8f1"/>
+<text x="938" y="703" class="green">第 9 步 · 指向同一个节点</text>
+<text x="938" y="747" class="note">pA is pB 成立，返回值为 8 的共享节点。</text>
+</svg>
