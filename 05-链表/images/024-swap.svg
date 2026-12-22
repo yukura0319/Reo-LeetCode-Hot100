@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="300" viewBox="0 0 880 300" font-family="Microsoft YaHei, sans-serif" fill="#182d46">
+  <title>交换后，prev 指向 dummy，fast 指向 2，slow 指向 1</title>
+  <rect width="880" height="300" rx="18" fill="#f6f9fc"/>
+  <text x="32" y="41" font-size="23" font-weight="bold">01　第一组交换完成后</text>
+  <text x="32" y="76" font-size="17">节点 2 已经排在节点 1 前面，三个变量仍指向原来的节点。</text>
+  <g text-anchor="middle" font-weight="bold">
+    <g transform="translate(96 0)">
+      <rect x="-53" y="112" width="106" height="66" rx="13" fill="white" stroke="#acbcd0" stroke-width="2"/>
+      <text y="154" font-size="21">dummy</text>
+      <path d="M56 145 H108 M100 138 L108 145 L100 152" stroke="#405875" stroke-width="3" fill="none"/>
+      <path d="M0 230 V188 M-7 197 L0 188 L7 197" stroke="#7040af" stroke-width="3" fill="none"/>
+      <rect x="-43" y="230" width="86" height="40" rx="10" fill="#7040af"/>
+      <text y="257" font-family="Consolas, monospace" font-size="22" fill="white">prev</text>
+    </g>
+    <g transform="translate(264 0)">
+      <rect x="-53" y="112" width="106" height="66" rx="13" fill="#e1efff" stroke="#3980ce" stroke-width="2"/>
+      <text y="154" font-size="27">2</text>
+      <path d="M56 145 H108 M100 138 L108 145 L100 152" stroke="#405875" stroke-width="3" fill="none"/>
+      <path d="M0 230 V188 M-7 197 L0 188 L7 197" stroke="#b34809" stroke-width="3" fill="none"/>
+      <rect x="-43" y="230" width="86" height="40" rx="10" fill="#b34809"/>
+      <text y="257" font-family="Consolas, monospace" font-size="22" fill="white">fast</text>
+    </g>
+    <g transform="translate(432 0)">
+      <rect x="-53" y="112" width="106" height="66" rx="13" fill="#e1efff" stroke="#3980ce" stroke-width="2"/>
+      <text y="154" font-size="27">1</text>
+      <path d="M56 145 H108 M100 138 L108 145 L100 152" stroke="#405875" stroke-width="3" fill="none"/>
+      <path d="M0 230 V188 M-7 197 L0 188 L7 197" stroke="#006d68" stroke-width="3" fill="none"/>
+      <rect x="-43" y="230" width="86" height="40" rx="10" fill="#006d68"/>
+      <text y="257" font-family="Consolas, monospace" font-size="22" fill="white">slow</text>
+    </g>
+    <g transform="translate(600 0)">
+      <rect x="-53" y="112" width="106" height="66" rx="13" fill="white" stroke="#acbcd0" stroke-width="2"/>
+      <text y="154" font-size="27">3</text>
+      <path d="M56 145 H108 M100 138 L108 145 L100 152" stroke="#405875" stroke-width="3" fill="none"/>
+
+    </g>
+    <g transform="translate(768 0)">
+      <rect x="-53" y="112" width="106" height="66" rx="13" fill="white" stroke="#acbcd0" stroke-width="2"/>
+      <text y="154" font-size="27">4</text>
+
+
+    </g>
+  </g>
+</svg>
