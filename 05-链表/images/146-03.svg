@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="1030" viewBox="0 0 960 1030" role="img" aria-labelledby="title desc">
+<title id="title">LRU 缓存 · 示例 1</title>
+<desc id="desc">容量为 2。每行显示操作后的缓存，左侧最近使用，右侧最久未使用。第 4 步访问 1 后，第 5 步淘汰 2，第 7 步淘汰 1。</desc>
+<style>
+text{font:19px "Microsoft YaHei","PingFang SC",sans-serif;fill:#20334c}
+.code,.item{font:bold 20px Consolas,monospace}
+.item{text-anchor:middle}
+.light{fill:#fff}
+.sub{fill:#516780;font-size:17px}
+.green{fill:#007465}
+.red{fill:#bc4027}
+</style>
+<rect width="960" height="1030" rx="20" fill="#f5f8fc"/>
+<rect width="960" height="108" rx="18" fill="#152f50"/>
+<text x="32" y="46" class="light" style="font-size:30px;font-weight:bold">LRU 缓存 · 示例 1</text>
+<text x="32" y="83" fill="white" class="light">容量为 2　｜　每行显示操作后的缓存，方框内为 key : value</text>
+<rect x="720" y="34" width="20" height="20" rx="5" fill="#2dd4bf"/>
+<text x="752" y="51" class="light">新插入或刚访问</text>
+<text x="32" y="150">步骤</text><text x="104" y="150">操作</text>
+<text x="302" y="150" class="green">最近使用</text><text x="446" y="150">最久未使用</text>
+<text x="596" y="150">发生了什么？</text><text x="850" y="150">输出</text>
+<g transform="translate(0 170)">
+<rect x="16" width="928" height="72" rx="11" fill="#fff"/>
+<text x="50" y="43" class="item sub">01</text>
+<text x="104" y="43" class="code">LRUCache(2)</text>
+<rect x="286" y="13" width="108" height="46" rx="9" fill="none" stroke="#9aafc5" stroke-dasharray="5 4"/>
+<text x="340" y="43" class="item sub">空</text>
+<rect x="440" y="13" width="108" height="46" rx="9" fill="none" stroke="#9aafc5" stroke-dasharray="5 4"/>
+<text x="494" y="43" class="item sub">空</text>
+<text x="596" y="43" class="">创建两个空位</text>
+<text x="870" y="43" class="item sub">null</text>
+</g>
+<g transform="translate(0 248)">
+<rect x="16" width="928" height="72" rx="11" fill="#fff"/>
+<text x="50" y="43" class="item sub">02</text>
+<text x="104" y="43" class="code">put(1, 1)</text>
+<rect x="286" y="13" width="108" height="46" rx="9" fill="#00796d"/>
+<text x="340" y="43" class="item light">1 : 1</text>
+<rect x="440" y="13" width="108" height="46" rx="9" fill="none" stroke="#9aafc5" stroke-dasharray="5 4"/>
+<text x="494" y="43" class="item sub">空</text>
+<text x="596" y="43" class="">插入 1</text>
+<text x="870" y="43" class="item sub">null</text>
+</g>
+<g transform="translate(0 326)">
+<rect x="16" width="928" height="72" rx="11" fill="#fff"/>
+<text x="50" y="43" class="item sub">03</text>
+<text x="104" y="43" class="code">put(2, 2)</text>
+<rect x="286" y="13" width="108" height="46" rx="9" fill="#00796d"/>
+<text x="340" y="43" class="item light">2 : 2</text>
+<rect x="440" y="13" width="108" height="46" rx="9" fill="#dee9f7"/>
+<text x="494" y="43" class="item ">1 : 1</text>
+<path d="M403 36h27m-8-7 8 7-8 7" stroke="#647d98" fill="none" stroke-width="2.5"/>
+<text x="596" y="43" class="">插入 2，缓存已满</text>
+<text x="870" y="43" class="item sub">null</text>
+</g>
+<g transform="translate(0 404)">
+<rect x="16" width="928" height="72" rx="11" fill="#e2f6f2"/>
+<text x="50" y="43" class="item sub">04</text>
+<text x="104" y="43" class="code">get(1)</text>
+<rect x="286" y="13" width="108" height="46" rx="9" fill="#00796d"/>
+<text x="340" y="43" class="item light">1 : 1</text>
+<rect x="440" y="13" width="108" height="46" rx="9" fill="#dee9f7"/>
+<text x="494" y="43" class="item ">2 : 2</text>
+<path d="M403 36h27m-8-7 8 7-8 7" stroke="#647d98" fill="none" stroke-width="2.5"/>
+<text x="596" y="43" class="green">访问 1，移到最左侧</text>
+<text x="870" y="43" class="item green">1</text>
+</g>
+<g transform="translate(0 482)">
+<rect x="16" width="928" height="72" rx="11" fill="#fff0e8"/>
+<text x="50" y="43" class="item sub">05</text>
+<text x="104" y="43" class="code">put(3, 3)</text>
+<rect x="286" y="13" width="108" height="46" rx="9" fill="#00796d"/>
+<text x="340" y="43" class="item light">3 : 3</text>
+<rect x="440" y="13" width="108" height="46" rx="9" fill="#dee9f7"/>
+<text x="494" y="43" class="item ">1 : 1</text>
+<path d="M403 36h27m-8-7 8 7-8 7" stroke="#647d98" fill="none" stroke-width="2.5"/>
+<text x="596" y="43" class="red">淘汰 2，插入 3</text>
+<text x="870" y="43" class="item sub">null</text>
+</g>
+<g transform="translate(0 560)">
+<rect x="16" width="928" height="72" rx="11" fill="#fff"/>
+<text x="50" y="43" class="item sub">06</text>
+<text x="104" y="43" class="code">get(2)</text>
+<rect x="286" y="13" width="108" height="46" rx="9" fill="#dee9f7"/>
+<text x="340" y="43" class="item ">3 : 3</text>
+<rect x="440" y="13" width="108" height="46" rx="9" fill="#dee9f7"/>
+<text x="494" y="43" class="item ">1 : 1</text>
+<path d="M403 36h27m-8-7 8 7-8 7" stroke="#647d98" fill="none" stroke-width="2.5"/>
+<text x="596" y="43" class="">2 已被淘汰，顺序不变</text>
+<text x="870" y="43" class="item red">-1</text>
+</g>
+<g transform="translate(0 638)">
+<rect x="16" width="928" height="72" rx="11" fill="#fff0e8"/>
+<text x="50" y="43" class="item sub">07</text>
+<text x="104" y="43" class="code">put(4, 4)</text>
+<rect x="286" y="13" width="108" height="46" rx="9" fill="#00796d"/>
+<text x="340" y="43" class="item light">4 : 4</text>
+<rect x="440" y="13" width="108" height="46" rx="9" fill="#dee9f7"/>
+<text x="494" y="43" class="item ">3 : 3</text>
+<path d="M403 36h27m-8-7 8 7-8 7" stroke="#647d98" fill="none" stroke-width="2.5"/>
+<text x="596" y="43" class="red">淘汰 1，插入 4</text>
+<text x="870" y="43" class="item sub">null</text>
+</g>
+<g transform="translate(0 716)">
+<rect x="16" width="928" height="72" rx="11" fill="#fff"/>
+<text x="50" y="43" class="item sub">08</text>
+<text x="104" y="43" class="code">get(1)</text>
+<rect x="286" y="13" width="108" height="46" rx="9" fill="#dee9f7"/>
+<text x="340" y="43" class="item ">4 : 4</text>
+<rect x="440" y="13" width="108" height="46" rx="9" fill="#dee9f7"/>
+<text x="494" y="43" class="item ">3 : 3</text>
+<path d="M403 36h27m-8-7 8 7-8 7" stroke="#647d98" fill="none" stroke-width="2.5"/>
+<text x="596" y="43" class="">1 已被淘汰，顺序不变</text>
+<text x="870" y="43" class="item red">-1</text>
+</g>
+<g transform="translate(0 794)">
+<rect x="16" width="928" height="72" rx="11" fill="#e2f6f2"/>
+<text x="50" y="43" class="item sub">09</text>
+<text x="104" y="43" class="code">get(3)</text>
+<rect x="286" y="13" width="108" height="46" rx="9" fill="#00796d"/>
+<text x="340" y="43" class="item light">3 : 3</text>
+<rect x="440" y="13" width="108" height="46" rx="9" fill="#dee9f7"/>
+<text x="494" y="43" class="item ">4 : 4</text>
+<path d="M403 36h27m-8-7 8 7-8 7" stroke="#647d98" fill="none" stroke-width="2.5"/>
+<text x="596" y="43" class="green">访问 3，移到最左侧</text>
+<text x="870" y="43" class="item green">3</text>
+</g>
+<g transform="translate(0 872)">
+<rect x="16" width="928" height="72" rx="11" fill="#e2f6f2"/>
+<text x="50" y="43" class="item sub">10</text>
+<text x="104" y="43" class="code">get(4)</text>
+<rect x="286" y="13" width="108" height="46" rx="9" fill="#00796d"/>
+<text x="340" y="43" class="item light">4 : 4</text>
+<rect x="440" y="13" width="108" height="46" rx="9" fill="#dee9f7"/>
+<text x="494" y="43" class="item ">3 : 3</text>
+<path d="M403 36h27m-8-7 8 7-8 7" stroke="#647d98" fill="none" stroke-width="2.5"/>
+<text x="596" y="43" class="green">访问 4，移到最左侧</text>
+<text x="870" y="43" class="item green">4</text>
+</g>
+<text x="34" y="995" style="font-weight:bold">关键看第 4 步　</text><text x="194" y="995">get(1) 让 1 回到最左侧，2 成了最久未使用的键，所以下一步淘汰 2。</text>
+</svg>
