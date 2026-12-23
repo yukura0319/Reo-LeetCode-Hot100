@@ -1,7 +1,6 @@
 <script setup>
 import { computed, ref } from 'vue'
 import { useData, withBase } from 'vitepress'
-import Outline from './Outline.vue'
 import { CodeXml, Search, Moon, Sun, Github, FolderClosed, ChevronRight, ChevronLeft, X } from 'lucide-vue-next'
 
 const { page, theme, isDark } = useData()
@@ -12,7 +11,6 @@ const all = computed(() => topics.value.flatMap(t => t.items))
 const topic = computed(() => topics.value.find(t => t.url === path.value || t.items.some(i => i.url === path.value)))
 const position = computed(() => all.value.findIndex(i => i.url === path.value))
 const article = computed(() => all.value[position.value])
-const hasOutline = computed(() => article.value && page.value.headers.length > 0)
 const link = item => withBase('/' + item.url + '.html')
 const dialog = ref()
 const query = ref('')
@@ -42,7 +40,7 @@ const results = computed(() => {
     <a v-for="r in results" :key="r.id" :href="link(r)" @click="dialog.close()">{{ r.id }}　{{ r.title }}</a>
     <p v-if="query.trim() && !results.length" class="muted">未找到相关题解</p>
   </dialog>
-  <div class="shell" :class="{ reading: hasOutline }">
+  <div class="shell">
     <aside>
       <nav aria-label="算法专题">
         <strong>算法专题</strong>
@@ -83,6 +81,5 @@ const results = computed(() => {
       </template>
     </main>
     <main v-else><a :href="withBase('/')">返回首页</a><h1>404</h1></main>
-    <Outline v-if="hasOutline" :key="path" :headers="page.headers"/>
   </div>
 </template>

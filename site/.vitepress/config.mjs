@@ -11,5 +11,5 @@ export default defineConfig({
   appearance: { initialValue: 'light' },
   scrollOffset: 24,
   themeConfig: { topics, github: 'https://github.com/' + repo },
-  markdown: { headers: true, math: true, image: { lazyLoading: true } }
+  markdown: { math: true, image: { lazyLoading: true } }
 })

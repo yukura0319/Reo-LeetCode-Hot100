@@ -62,7 +62,6 @@ dialog { background:var(--vp-c-bg); color:inherit; width:min(90vw,560px); max-he
 dialog::backdrop { background:#1115; }
 dialog input { flex:1; min-width:0; }
 dialog a { display:block; padding:12px; border-radius:10px; }
-.outline { display:none; }
 @media (min-width:760px) {
   .bar,.shell { width:90%; }
   .bar { height:98px; padding-inline:0; }
@@ -73,7 +72,7 @@ dialog a { display:block; padding:12px; border-radius:10px; }
     gap:clamp(24px,3vw,48px);
     padding:0;
   }
-  aside,.outline {
+  aside {
     position:sticky;
     top:24px;
     align-self:start;
@@ -91,15 +90,6 @@ dialog a { display:block; padding:12px; border-radius:10px; }
   .crumb { margin-top:18px; }
   .entry { min-height:56px; margin-bottom:14px; }
   .vp-doc :is(h2,h3) { scroll-margin-top:24px; }
-}
-@media (min-width:1120px) {
-  .reading { grid-template-columns:var(--rail) minmax(0,960px) clamp(194px,16vw,244px); }
-  .outline { display:block; border-left:var(--line); padding:6px 0 6px 18px; font-size:14px; }
-  .outline strong { display:block; margin-bottom:12px; font-size:15px; }
-  .outline a { display:block; padding:6px 0; color:var(--muted); overflow-wrap:anywhere; }
-  .outline .nested { padding-left:14px; }
-  .outline a:hover,.outline [aria-current] { color:var(--vp-c-brand-1); }
-  .outline [aria-current] { font-weight:600; }
 }
 @media (max-width:759px) {
   aside { display:none; }

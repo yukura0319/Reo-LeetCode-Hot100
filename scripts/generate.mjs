@@ -3,7 +3,7 @@ import { resolve } from 'node:path'
 
 const names = '哈希 双指针 滑动窗口 子串 普通数组 矩阵 链表 二叉树 图论 回溯 二分查找 栈 堆 贪心算法 动态规划 多维动态规划 技巧'.split(' ')
 const levels = JSON.parse(readFileSync('metadata/difficulty.json', 'utf8'))
-const order = readFileSync('README.md', 'utf8')
+const order = JSON.parse(readFileSync('metadata/order.json', 'utf8'))
 const output = resolve('site/content')
 const seen = new Set()
 const catalog = names.map(name => ({ name, url: 'topics/' + name, items: [] }))
@@ -36,7 +36,7 @@ for (const dir of readdirSync('.', { withFileTypes: true })) {
 const topics = catalog.filter(t => t.items.length)
 for (const topic of topics) writeFileSync(output + '/' + topic.url + '.md', '# ' + topic.name + '\n')
 const rank = item => {
-  const pos = order.indexOf(item.url + '.md')
+  const pos = order.indexOf(item.id)
   return pos < 0 ? Infinity : pos
 }
 for (const t of topics) t.items.sort((a,b) => rank(a) - rank(b) || a.id - b.id)
