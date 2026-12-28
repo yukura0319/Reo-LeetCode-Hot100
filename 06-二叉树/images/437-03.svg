@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="414" viewBox="0 0 880 414" role="img" aria-labelledby="title desc">
+  <title id="title">路径总和 Ⅲ · 前缀和递归过程</title>
+  <desc id="desc">依次访问 10、5、3、2。访问 3 时找到前缀和 10，路径 5 到 3 满足目标和 8。返回时逆序撤销前缀和，答案仍为 1。</desc>
+  <style>
+    text { font: 18px "Microsoft YaHei","PingFang SC",sans-serif; fill: #20344c }
+    .head { font-size: 21px; font-weight: bold }
+    .label { font-size: 16px; fill: #52667d }
+    .code { font: 18px Consolas,monospace }
+    .hit { fill: #006852; font-weight: bold }
+    .step { font: bold 16px Arial,sans-serif; fill: white; text-anchor: middle }
+  </style>
+  <rect width="880" height="414" rx="16" fill="#f6f9fd"/>
+  <text x="26" y="37" class="head">递归进入</text>
+  <text x="147" y="37" class="code">10 → 5 → 3 → 2</text>
+  <text x="851" y="37" text-anchor="end" class="code">targetSum = 8</text>
+  <rect x="16" y="56" width="848" height="235" rx="10" fill="white"/>
+  <g class="label">
+    <text class="label" x="70" y="83">调用（节点，已有和）</text>
+    <text class="label" x="279" y="83">加上节点值</text>
+    <text class="label" x="435" y="83">先查找（当前和 − 8）</text>
+    <text class="label" x="645" y="83">再记录前缀和</text>
+    <text class="label" x="813" y="83" text-anchor="middle">ans</text>
+  </g>
+  <path d="M30 96H850" stroke="#dbe4ef"/>
+  <rect x="23" y="193" width="834" height="46" rx="8" fill="#d8f5eb"/>
+  <path d="M45 120V264" stroke="#b3c8e5" stroke-width="2"/>
+  <g fill="#3567ab">
+    <circle cx="45" cy="120" r="14"/><circle cx="45" cy="168" r="14"/>
+    <circle cx="45" cy="216" r="14" fill="#00775e"/><circle cx="45" cy="264" r="14"/>
+  </g>
+  <text class="step" x="45" y="126">1</text>
+  <text class="step" x="45" y="174">2</text>
+  <text class="step" x="45" y="222">3</text>
+  <text class="step" x="45" y="270">4</text>
+  <text class="code" y="126"><tspan x="70">dfs(10, 0)</tspan><tspan x="279">0 + 10 = 10</tspan><tspan x="435">10 − 8 = 2</tspan><tspan x="645">prefix[10] += 1</tspan><tspan x="808">0</tspan></text>
+  <text class="code" y="174"><tspan x="70">dfs(5, 10)</tspan><tspan x="279">10 + 5 = 15</tspan><tspan x="435">15 − 8 = 7</tspan><tspan x="645">prefix[15] += 1</tspan><tspan x="808">0</tspan></text>
+  <text class="code hit" y="222"><tspan x="70">dfs(3, 15)</tspan><tspan x="279">15 + 3 = 18</tspan><tspan x="435">18 − 8 = 10</tspan><tspan x="645">prefix[18] += 1</tspan><tspan x="808">1</tspan></text>
+  <text class="code" y="270"><tspan x="70">dfs(2, 18)</tspan><tspan x="279">18 + 2 = 20</tspan><tspan x="435">20 − 8 = 12</tspan><tspan x="645">prefix[20] += 1</tspan><tspan x="808">1</tspan></text>
+  <text x="580" y="126" class="label">未找到</text>
+  <text x="580" y="174" class="label">未找到</text>
+  <text x="580" y="222" class="hit">找到</text>
+  <text x="580" y="270" class="label">未找到</text>
+  <text x="27" y="325" class="hit">第 3 步</text>
+  <text x="115" y="325">前缀和 10 出现过 1 次，去掉开头的 10，剩下的路径是</text>
+  <text x="630" y="325" class="hit">5 → 3</text>
+  <path d="M26 346H854" stroke="#d3deeb"/>
+  <text x="27" y="384" class="head">逐层返回</text>
+  <text x="147" y="384">依次将前缀和 20 → 18 → 15 → 10 的计数减 1</text>
+  <text x="850" y="384" text-anchor="end" class="code hit">ans = 1</text>
+</svg>
